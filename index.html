@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Exam Scheduler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="app-header">
+        <div class="header-left">
+            <span class="app-logo">📆</span>
+            <h1 class="app-name"> Student Exam Scheduler</h1>
+        </div>
+        <div class="header-right">
+            <button class="theme-toggle" aria-label="Toggle Theme">
+                🌙
+            </button>
+        </div>
+    </header>
+    <main class="app-main">
+        <section class="inputs-section">
+            <section class="card subject-card">
+                <header class="card-header">
+                    <h2>Subject</h2>
+                    <span class="active-count">4 subjects</span>
+                </header>
+
+                <div class="subject-input">
+                    <input type="text" placeholder="Add subject" aria-label="Add subject">
+                    <button type="button">+</button>
+                </div>
+
+                <ul class="subject-list">
+                    <li class="subject dsa"> DSA-1</li>
+                    <li class="subject dm"> DM</li>
+                    <li class="subject coa"> COA</li>
+                    <li class="subject oopj"> OOPJ</li>
+                    <li class="subject r"> R programming</li>
+                </ul>
+            </section>
+
+            <section class="card exam-card">
+                <header class="card-header">
+                    <h2>Exams</h2>
+                    <a href="#" class="view-all">View All</a>
+                </header>
+                <div class="exam-item urgent">
+                    <h3>OOPJ</h3>
+                    <p class="exam-type">Written Exam</p>
+                    <time datetime="2025-10-12T10:00">Oct 12, 10:00 AM</time>
+                    <span class="exam-status">In 2 days</span>
+                </div>
+
+                <div class="exam-item">
+                    <h3>R programming</h3>
+                    <p class="exam-type">Submission</p>
+                    <time datetime="2025-10-20T23:59">Oct 20, 11:59 PM</time>
+                </div>
+            </section>
+
+            <section class="card progress-card">
+                <header class="card-header">
+                    <h2>Progress</h2>
+                </header>
+
+                <div class="progress-item">
+                    <h3>COA</h3>
+                    <div class="strength">
+                        <span>Weak</span>
+                        <span class="active">Avg</span>
+                        <span>Strong</span>
+                    </div>
+                    <span class="status revision">Needs Revision</span>
+                </div>
+
+                <div class="progress-item">
+                    <h3>DSA-1</h3>
+                    <div class="strength">
+                        <span>Weak</span>
+                        <span>Avg</span>
+                        <span class="active">Strong</span>
+                    </div>
+                    <span class="status done">Done</span>
+                </div>
+            </section>
+        </section>
+        <section class="weekly-plan">
+            <header class="plan-header">
+                <h2>Weekly Plan</h2>
+                <span class="legend">Needs Revision</span>
+                <a href="#" class="edit-layout">Edit Layout</a>
+            </header>
+            <table class="timetable">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Mon</th>
+                        <th>Tue</th>
+                        <th>Wed</th>
+                        <th>Thu</th>
+                        <th>Fri</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th>9 AM</th>
+                        <td class="coa revision">COA</td>
+                        <td></td>
+                        <td class="coa">COA</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+
+                    <tr>
+                        <th>11 AM</th>
+                        <td></td>
+                        <td class="dsa">DSA-1</td>
+                        <td></td>
+                        <td class="dsa">DSa-1</td>
+                        <td></td>
+                    </tr>
+
+                    <tr>
+                        <th>1 PM</th>
+                        <td class="dm">DM</td>
+                        <td></td>
+                        <td class="r">R programming</td>
+                        <td class="dm">DM</td>
+                        <td class="oopj">OOPJ</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,238 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.5;
+}
+
+/* Css vraibles */
+:root {
+    /* light mode */
+    --bg-main: #f8fafc;
+    --bg-card: #ffffff;
+    --bg-muted: #eef2f7;
+
+    --text-primary: #0f172a;
+    --text-secondary: #e2e8f0;
+
+    --accent-blue: #3b82f6;
+    --accent-red: #ef4444;
+    --accent-green: #22c55e;
+    --accent-yellow: #eab308;
+}
+
+body{
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+}
+
+.app-main{
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.app-header{
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem 2rem;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.app-logo{
+    font-size: 1.5rem;
+}
+
+.app-name{
+    font-size: 1.25rem;
+    font-weight: 600rem;
+}
+
+.theme-toggle{
+    background: none;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+}
+
+.inputs-section{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.card{
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.25rem;
+}
+
+.card-heaer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.class-header h2{
+    font-size: 1.1rem;
+}
+
+.subject-input{
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.subject-input input{
+    flex:1;
+    padding: 0.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+
+.subject-input button {
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  border: none;
+  background-color: var(--accent-blue);
+  color: white;
+  cursor: pointer;
+}
+
+.subject-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.subject {
+  background-color: var(--bg-muted);
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.exam-item {
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.exam-item.urgent {
+  border-color: var(--accent-red);
+}
+
+.exam-type {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.exam-status {
+  color: var(--accent-red);
+  font-weight: 500;
+}
+
+.progress-item {
+  margin-bottom: 1rem;
+}
+
+.strength {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
+.strength span {
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  background-color: var(--bg-muted);
+  font-size: 0.8rem;
+}
+
+.strength .active {
+  background-color: var(--accent-blue);
+  color: white;
+}
+
+.status {
+  font-size: 0.8rem;
+}
+
+.status.revision {
+  color: var(--accent-yellow);
+}
+
+.status.done {
+  color: var(--accent-green);
+}
+
+.weekly-plan {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.plan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.timetable {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.timetable th,
+.timetable td {
+  border: 1px solid var(--border-color);
+  padding: 0.75rem;
+}
+
+.timetable th {
+  background-color: var(--bg-muted);
+}
+
+.calculus {
+  background-color: #dbeafe;
+}
+
+.physics {
+  background-color: #dcfce7;
+}
+
+.history {
+  background-color: #fde68a;
+}
+
+.literature {
+  background-color: #e9d5ff;
+}
+
+.revision {
+  outline: 2px dashed var(--accent-yellow);
+}
